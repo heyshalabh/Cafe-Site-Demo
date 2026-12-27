@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MUSAFIR CAFE — Good Food. Great Stories. Endless Chai.</title>
+  <meta
+    name="description"
+    content="Musafir Cafe blends authentic Indian roadside dhaba warmth with a modern aesthetic café vibe. Drop by for kulhad chai, crispy parathas, street food & great conversations."
+  />
+
+  <!-- Google Fonts: Playfair Display, Poppins & Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600;1,700&family=Poppins:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- =========================================================
+       NAVIGATION
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Musafir Cafe Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+            <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+            <line x1="6" x2="6" y1="2" y2="4"/>
+            <line x1="10" x2="10" y1="2" y2="4"/>
+            <line x1="14" x2="14" y1="2" y2="4"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          MUSAFIR CAFE
+          <small>CHAI • FOOD • STORIES</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn--primary btn--sm">Visit Us</a>
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#specials">Musafir Specials</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a href="#contact" class="btn btn--primary">Visit Us</a>
+  </div>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+         ========================================================= -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-badge">
+            <span class="hero-badge-dot" aria-hidden="true"></span>
+            A LITTLE DESI. A LITTLE DIFFERENT.
+          </div>
+
+          <h1 class="hero-title">
+            <span>Good Food.</span>
+            <span>Great Stories.</span>
+            <span class="accent">Endless Chai.</span>
+          </h1>
+
+          <p class="hero-desc">
+            A cozy little pit-stop where the soul of an old-school Indian roadside
+            dhaba meets warm lights, rustic wood, and unhurried conversations.
+            Pull up a chair—there’s always a fresh kulhad brewing for you.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn--primary">
+              Explore Our Menu
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--secondary">Find Us</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="hero-meta-icon" aria-hidden="true">☕</span>
+              <span>Fresh Kulhad Chai</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-icon" aria-hidden="true">🫓</span>
+              <span>Hot Desi Comfort</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="hero-meta-icon" aria-hidden="true">🧭</span>
+              <span>Made for Wanderers</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-frame-backdrop" aria-hidden="true"></div>
+          <div class="hero-stamp" aria-hidden="true">
+            EST. FOR
+            <strong>CHAI</strong>
+            LOVERS • KM 0
+          </div>
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-chai.jpg"
+              alt="Steaming Indian masala chai poured into terracotta kulhad cups beside crispy parathas at Musafir Cafe"
+            />
+          </div>
+          <div class="hero-floating-badge">
+            <span>Made with Love</span>
+            <span aria-hidden="true">❤️</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Subtle Travel & Dhaba Marquee Strip -->
+    <div class="dhaba-strip" aria-hidden="true">
+      <div class="dhaba-strip-track">
+        <span>Kulhad Chai</span><span class="dhaba-strip-dot">✦</span>
+        <span>Masala Chai</span><span class="dhaba-strip-dot">✦</span>
+        <span>Aloo Paratha</span><span class="dhaba-strip-dot">✦</span>
+        <span>Chole Bhature</span><span class="dhaba-strip-dot">✦</span>
+        <span>Pahadi Maggi</span><span class="dhaba-strip-dot">✦</span>
+        <span>Cold Coffee</span><span class="dhaba-strip-dot">✦</span>
+        <span>Hot Momos</span><span class="dhaba-strip-dot">✦</span>
+        <span>Good Vibes</span><span class="dhaba-strip-dot">✦</span>
+        <span>Kulhad Chai</span><span class="dhaba-strip-dot">✦</span>
+        <span>Masala Chai</span><span class="dhaba-strip-dot">✦</span>
+        <span>Aloo Paratha</span><span class="dhaba-strip-dot">✦</span>
+        <span>Chole Bhature</span><span class="dhaba-strip-dot">✦</span>
+        <span>Pahadi Maggi</span><span class="dhaba-strip-dot">✦</span>
+        <span>Cold Coffee</span><span class="dhaba-strip-dot">✦</span>
+        <span>Hot Momos</span><span class="dhaba-strip-dot">✦</span>
+        <span>Good Vibes</span><span class="dhaba-strip-dot">✦</span>
+      </div>
+    </div>
+
+    <!-- =========================================================
+         ABOUT MUSAFIR
+         ========================================================= -->
+    <section class="section offwhite-bg" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <div class="about-hand-label">our cozy corner ✦</div>
+          <div class="about-img-main">
+            <img
+              src="assets/cafe-interior.jpg"
+              alt="Warm rustic wooden interior of Musafir Cafe with Edison pendant lights and charpai-inspired seating"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-img-small">
+            <img
+              src="assets/chole-bhature.jpg"
+              alt="Freshly served Chole Bhature in a rustic bowl at Musafir Cafe"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="about-content reveal">
+          <span class="eyebrow">About Musafir</span>
+          <h2 class="section-title">
+            Not Just A Cafe,<br />It’s A <em>Feeling.</em>
+          </h2>
+          <p>
+            Every traveller—whether you’re crossing highways or just surviving a
+            long Tuesday—deserves a warm corner to pause. That’s how
+            <strong>Musafir Cafe</strong> was born: a laid-back Indian hangout
+            built around earthy flavours, honest street-style food, and the
+            unmistakable comfort of a steaming kulhad.
+          </p>
+          <p>
+            No stiff formalities, no rushing you off the table. Just rustic wood,
+            warm hanging bulbs, a plate of buttered parathas shared between
+            friends, and stories that stretch long after the last sip.
+          </p>
+
+          <blockquote class="about-note">
+            “Some journeys take you to new cities. The best ones end right here,
+            over adrak chai and familiar laughter.”
+          </blockquote>
+
+          <div class="about-tags">
+            <span class="about-tag">Warm Dhaba Hospitality</span>
+            <span class="about-tag">Freshly Brewed Tea</span>
+            <span class="about-tag">Hangout-Friendly Seating</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         OUR MENU
+         ========================================================= -->
+    <section class="section paper-bg" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Our Menu</span>
+          <h2 class="section-title">Sip, Bite &amp; <em>Savour.</em></h2>
+          <p class="section-subtitle">
+            From earthy kulhad chai and buttery parathas to late-evening café
+            favourites—freshly prepared when you order.
+          </p>
+          <span class="menu-note">
+            Note: Prices shown are editable placeholders — update them in <code>script.js</code>.
+          </span>
+          <div class="route-divider" aria-hidden="true">
+            <span></span> ✦ <span></span>
+          </div>
+        </div>
+
+        <!-- Category Filters -->
+        <div class="menu-filters reveal" role="tablist" aria-label="Menu categories">
+          <button class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">All Items</button>
+          <button class="filter-btn" data-filter="chai" role="tab" aria-selected="false">Chai &amp; Beverages</button>
+          <button class="filter-btn" data-filter="desi" role="tab" aria-selected="false">Desi Food</button>
+          <button class="filter-btn" data-filter="snacks" role="tab" aria-selected="false">Snacks &amp; Fast Food</button>
+          <button class="filter-btn" data-filter="sweet" role="tab" aria-selected="false">Sweet Treats</button>
+        </div>
+
+        <!-- Dynamic Menu Grid -->
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+
+        <div class="menu-cta-wrap reveal">
+          <button type="button" class="btn btn--secondary" id="toggleFullMenuBtn">
+            View Full Menu
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MUSAFIR SPECIALS
+         ========================================================= -->
+    <section class="section dark-bg" id="specials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow eyebrow--light">House Favourites</span>
+          <h2 class="section-title section-title--light">
+            Musafir <em>Specials</em>
+          </h2>
+          <p class="section-subtitle section-subtitle--light">
+            Four signature orders that keep our regulars coming back—rain or
+            shine, solo or with the whole squad.
+          </p>
+          <div class="route-divider route-divider--light" aria-hidden="true">
+            <span></span> ✦ <span></span>
+          </div>
+        </div>
+
+        <div class="specials-grid" id="specialsGrid"></div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         THE VIBE / GALLERY
+         ========================================================= -->
+    <section class="section offwhite-bg" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">The Vibe</span>
+          <h2 class="section-title">Good Vibes. <em>Better Bites.</em></h2>
+          <p class="section-subtitle">
+            Warm evening glow, clinking kulhads, rustic corners, and plates made
+            for sharing.
+          </p>
+          <div class="route-divider" aria-hidden="true">
+            <span></span> ✦ <span></span>
+          </div>
+        </div>
+
+        <div class="gallery-grid reveal">
+          <figure class="gallery-item g-span-5" data-caption="Golden-hour kulhad chai & parathas — the Musafir welcome">
+            <img src="assets/hero-chai.jpg" alt="Steaming masala chai in kulhad clay cups with parathas" loading="lazy" />
+            <figcaption class="gallery-caption">Golden-hour kulhad chai &amp; parathas</figcaption>
+          </figure>
+
+          <figure class="gallery-item g-span-4" data-caption="Earthy lime-wash walls, brass lamps & woven seating">
+            <img src="assets/cafe-interior.jpg" alt="Rustic Indian cafe interior with warm hanging lights" loading="lazy" />
+            <figcaption class="gallery-caption">Our warm, earthy seating corner</figcaption>
+          </figure>
+
+          <figure class="gallery-item g-span-3" data-caption="Steaming street-style momos with fiery chutney">
+            <img src="assets/momos.jpg" alt="Hot steamed vegetable momos with red chutney" loading="lazy" />
+            <figcaption class="gallery-caption">Fresh momos &amp; red chutney</figcaption>
+          </figure>
+
+          <figure class="gallery-item g-span-4" data-caption="Evenings hit different with good friends & hot chai">
+            <img src="assets/cafe-friends.jpg" alt="Friends laughing over kulhad chai and snacks in the evening" loading="lazy" />
+            <figcaption class="gallery-caption">Stories, laughs &amp; evening adda</figcaption>
+          </figure>
+
+          <figure class="gallery-item g-span-3" data-caption="Puffed golden bhaturas with spicy dhaba-style chole">
+            <img src="assets/chole-bhature.jpg" alt="Authentic Indian chole bhature served hot" loading="lazy" />
+            <figcaption class="gallery-caption">Classic Chole Bhature</figcaption>
+          </figure>
+
+          <figure class="gallery-item g-span-7" data-caption="Crisp stuffed Aloo Paratha topped with melting white butter">
+            <img src="assets/aloo-paratha.jpg" alt="Crispy stuffed aloo paratha with butter, curd and pickle" loading="lazy" />
+            <figcaption class="gallery-caption">Hot Aloo Paratha with white butter</figcaption>
+          </figure>
+
+          <figure class="gallery-item g-span-5" data-caption="Slow-brewed masala chai served the traditional earthen way">
+            <img src="assets/hero-chai.jpg" alt="Traditional Indian kulhad chai with spices" loading="lazy" />
+            <figcaption class="gallery-caption">Kulhad Chai, brewed fresh to order</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         WHY MUSAFIR?
+         ========================================================= -->
+    <section class="section paper-bg" id="why">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Why Musafir?</span>
+          <h2 class="section-title">Simple Things, Done <em>Right.</em></h2>
+          <p class="section-subtitle">
+            No gimmicks—just warm hospitality, honest food, and a space that
+            feels easy to linger in.
+          </p>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2c1 3-1 5 2 7 2 1.5 3 3.5 3 6a5 5 0 0 1-10 0c0-2.5 1-4.5 3-6 1-1 1.5-2.5 2-7Z"/>
+              </svg>
+            </div>
+            <h3>Freshly Prepared Food</h3>
+            <p>Hot tawa parathas, crisp snacks, and comfort bowls made fresh when your order comes in.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+                <path d="M6 2v3M10 2v3M14 2v3"/>
+              </svg>
+            </div>
+            <h3>Chai Worth Coming Back For</h3>
+            <p>Balanced spices, crushed ginger, and the earthy aroma of a real terracotta kulhad in every pour.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+              </svg>
+            </div>
+            <h3>Cozy Hangout Space</h3>
+            <p>Warm hanging lights, rustic wooden tables, and a relaxed vibe suited for catch-ups or quiet breaks.</p>
+          </article>
+
+          <article class="why-card reveal">
+            <div class="why-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+            </div>
+            <h3>Good Food, Good Company</h3>
+            <p>Generous plates meant to be passed around the table, paired with easy conversations and zero rush.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         CUSTOMER REVIEWS (Editable Placeholders)
+         ========================================================= -->
+    <section class="section offwhite-bg" id="reviews">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Kind Words</span>
+          <h2 class="section-title">What Our Guests <em>Say.</em></h2>
+          <p class="section-subtitle">
+            Sample review cards ready to be replaced with your real customer
+            stories from Google or Instagram.
+          </p>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid"></div>
+        <p class="reviews-disclaimer">
+          * Sample placeholder testimonials — edit customer names, ratings, and text inside <code>script.js</code>.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         LOCATION & CONTACT
+         ========================================================= -->
+    <section class="section paper-bg" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Find Us</span>
+          <h2 class="section-title">
+            Your Next Stop Is <em>Musafir.</em>
+          </h2>
+          <p class="section-subtitle">
+            Drop by with friends, stop in for a quick kulhad on your way home,
+            or message us on WhatsApp before you swing by.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card reveal">
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Address</strong>
+                  <!-- REPLACE with actual café address -->
+                  <p>[Shop / Plot No., Street Name, Locality, City, State – PIN Code]</p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Opening Hours</strong>
+                  <!-- REPLACE with actual café timings -->
+                  <p>Mon – Sun: [8:00 AM – 11:00 PM]</p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Phone</strong>
+                  <!-- REPLACE with actual phone number -->
+                  <p><a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Instagram</strong>
+                  <!-- REPLACE with actual Instagram URL & handle -->
+                  <p><a href="https://instagram.com/your-musafir-cafe-handle" target="_blank" rel="noopener noreferrer">@musafircafe [Update Link]</a></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-actions">
+              <!-- REPLACE 91XXXXXXXXXX with actual WhatsApp number -->
+              <a
+                href="https://wa.me/91XXXXXXXXXX?text=Hi%20Musafir%20Cafe!%20I%27d%20love%20to%20visit%20soon."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--whatsapp"
+              >
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                WhatsApp Us
+              </a>
+              <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+                Get Directions
+              </a>
+            </div>
+          </div>
+
+          <!-- Google Maps Embed Placeholder -->
+          <div class="map-panel reveal">
+            <div class="map-frame">
+              <!-- REPLACE src with your Google Maps Embed iframe URL -->
+              <iframe
+                title="Musafir Cafe Location Map Placeholder"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=77.15%2C28.58%2C77.26%2C28.66&amp;layer=mapnik"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+            <div class="map-caption">
+              <span>Google Maps Placeholder</span>
+              <small>Replace embed URL in index.html</small>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prominent Closing CTA -->
+        <div class="cta-banner reveal">
+          <h3>Come Over, We’ve Got Your Chai Ready!</h3>
+          <p>
+            Grab your favourite people, leave the hurry outside, and pull up a
+            wooden chair at Musafir Cafe.
+          </p>
+          <a href="#menu" class="btn btn--mustard">Browse the Menu</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1"/>
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              MUSAFIR CAFE
+              <small>EST. FOR WANDERERS</small>
+            </span>
+          </a>
+          <p>
+            A little desi, a little different. Serving steaming kulhad chai,
+            hearty comfort food, and warm memories every day.
+          </p>
+          <div class="social-links">
+            <a href="https://instagram.com/your-musafir-cafe-handle" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+              </svg>
+            </a>
+            <a href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+            </a>
+            <a href="tel:+91XXXXXXXXXX" class="social-link" aria-label="Call Musafir Cafe">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#specials">Musafir Specials</a></li>
+            <li><a href="#gallery">The Vibe</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Menu Highlights</h4>
+          <ul>
+            <li><a href="#menu">Kulhad &amp; Masala Chai</a></li>
+            <li><a href="#menu">Aloo &amp; Paneer Paratha</a></li>
+            <li><a href="#menu">Chole Bhature</a></li>
+            <li><a href="#menu">Momos &amp; Fries</a></li>
+            <li><a href="#menu">Shakes &amp; Brownies</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Details</h4>
+          <ul>
+            <li>[Street / Locality, City – PIN]</li>
+            <li>Open Daily: [8:00 AM – 11:00 PM]</li>
+            <li><a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></li>
+            <li><a href="mailto:hello@musafircafe.example">hello@musafircafe.example</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="year">2026</span> Musafir Cafe. All rights reserved.</p>
+        <p>Crafted with warm chai &amp; good vibes.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Image preview">
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+      <img src="" alt="" id="lightboxImg" />
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m18 15-6-6-6 6"/>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
